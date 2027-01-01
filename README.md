@@ -1,6 +1,6 @@
 # Hi, I'm Hassan Akhtar 👋
 
-MS AI and Autonomous student at **NUST SEECS**, Islamabad. I build real-time computer vision
+Research Engineer in the R&D team at **Truid**, and MS AI and Autonomous student at **NUST SEECS**, Islamabad. I build real-time computer vision
 systems that run on edge devices, and AI agents that use tools to get real work done.
 
 ### 🔬 Research
